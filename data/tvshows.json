@@ -1,6 +1,246 @@
 [
   {
     "id": "tv-026",
+    "tmdb_id": 250670,
+    "name": "Maxton Hall – The World Between Us",
+    "first_air_date": "2024-05-09",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.3,
+    "votes": "693",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+    "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+    "critic_score": 83,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-027",
+    "tmdb_id": 294607,
+    "name": "Trinity",
+    "first_air_date": "2026-12-01",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 6.1,
+    "votes": "62",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
+    "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+    "critic_score": 61,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-028",
+    "tmdb_id": 310818,
+    "name": "Yunchu's Vengeance",
+    "first_air_date": "2026-12-09",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 7.0,
+    "votes": "3",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+    "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
+    "critic_score": 70,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-029",
+    "tmdb_id": 338215,
+    "name": "The Riot",
+    "first_air_date": "2026-12-09",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 0.0,
+    "votes": "0",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+    "overview": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+    "critic_score": 0,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-030",
+    "tmdb_id": 336108,
+    "name": "Grifters",
+    "first_air_date": "2026-12-09",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 0.0,
+    "votes": "0",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+    "critic_score": 0,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-031",
+    "tmdb_id": 157061,
+    "name": "The Devil's Hour",
+    "first_air_date": "2022-10-28",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 7.2,
+    "votes": "357",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+    "overview": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+    "critic_score": 72,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-032",
+    "tmdb_id": 153312,
+    "name": "Tulsa King",
+    "first_air_date": "2022-11-13",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.3,
+    "votes": "3,004",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+    "critic_score": 83,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-033",
+    "tmdb_id": 85077,
+    "name": "The Chosen",
+    "first_air_date": "2019-04-21",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.9,
+    "votes": "1,108",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+    "overview": "The life of Christ through the eyes of those who encountered him.",
+    "critic_score": 89,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-09T12:23:00Z"
+  },
+  {
+    "id": "tv-026",
     "tmdb_id": 84773,
     "name": "The Lord of the Rings: The Rings of Power",
     "first_air_date": "2022-09-01",
@@ -508,245 +748,5 @@
     "latest_season": 1,
     "trending": true,
     "last_synced": "2026-12-07T14:35:45Z"
-  },
-  {
-    "id": "tv-027",
-    "tmdb_id": 64840,
-    "name": "Signal",
-    "first_air_date": "2016-01-22",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 8.2,
-    "votes": "210",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/wuFv8PRksmARa0PDRnLAbPtVfUN.jpg",
-    "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-    "critic_score": 82,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T14:35:45Z"
-  },
-  {
-    "id": "tv-028",
-    "tmdb_id": 290856,
-    "name": "Marshals",
-    "first_air_date": "2026-03-01",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 8.0,
-    "votes": "453",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-    "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
-    "critic_score": 80,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T14:35:45Z"
-  },
-  {
-    "id": "tv-029",
-    "tmdb_id": 81723,
-    "name": "The Gilded Age",
-    "first_air_date": "2022-01-24",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 7.7,
-    "votes": "315",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-    "critic_score": 77,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T14:35:45Z"
-  },
-  {
-    "id": "tv-030",
-    "tmdb_id": 224377,
-    "name": "Harry Potter",
-    "first_air_date": "2026-12-25",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 0.0,
-    "votes": "0",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kR99DOMt3L4eKhJxKUCmYVQPr2K.jpg",
-    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-    "critic_score": 0,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T14:35:45Z"
-  },
-  {
-    "id": "tv-031",
-    "tmdb_id": 307478,
-    "name": "The Perfect Lie",
-    "first_air_date": "2026-10-30",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 7.4,
-    "votes": "7",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/frvRrn3QclVP76RkBBKEmwcXEaV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
-    "overview": "After a heart-fluttering date, Joonho, a heart surgeon with a perfect smile, and Jisun, a free-spirited teacher-librarian, share a special night. The next day, they meet at a police station with completely different memories. A shocking polygraph result turns their lives upside down.",
-    "critic_score": 74,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T14:35:45Z"
-  },
-  {
-    "id": "tv-026",
-    "tmdb_id": 103540,
-    "name": "Percy Jackson and the Olympians",
-    "first_air_date": "2023-12-19",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 7.3,
-    "votes": "898",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-    "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-    "critic_score": 73,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T09:30:10Z"
-  },
-  {
-    "id": "tv-027",
-    "tmdb_id": 130853,
-    "name": "Bad Monkey",
-    "first_air_date": "2024-08-13",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 7.2,
-    "votes": "250",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-    "critic_score": 72,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T09:30:10Z"
-  },
-  {
-    "id": "tv-026",
-    "tmdb_id": 171802,
-    "name": "Blade Runner 2099",
-    "first_air_date": "2026-11-24",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 6.2,
-    "votes": "155",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-    "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-    "critic_score": 62,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-07T03:41:37Z"
   }
 ]
