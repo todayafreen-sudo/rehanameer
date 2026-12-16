@@ -1,6 +1,39 @@
 [
   {
     "id": "mov-031",
+    "tmdb_id": 1559982,
+    "title": "Give Me Some Sugah",
+    "original_title": "Give Me Some Sugah",
+    "release_year": 2026,
+    "release_date": "2026-12-16",
+    "runtime": "124 min",
+    "genres": [
+      "Drama",
+      "Cinema"
+    ],
+    "director": "Various Auteurs",
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 6.0,
+    "votes": "1",
+    "box_office": "$150M+",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+    "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+    "critic_score": 60,
+    "certification": "PG-13",
+    "streaming": [
+      "Theatrical",
+      "Select VOD"
+    ],
+    "tagline": "A MovixWires Global Feature Spotlight.",
+    "status": "Released",
+    "trending": true,
+    "last_synced": "2026-12-16T15:46:02Z"
+  },
+  {
+    "id": "mov-031",
     "tmdb_id": 1170608,
     "title": "Dune: Part Three",
     "original_title": "Dune: Part Three",
@@ -15,7 +48,7 @@
     "cast": [
       "Ensemble Cast"
     ],
-    "rating": 6.7,
+    "rating": 6.8,
     "votes": "107",
     "box_office": "$150M+",
     "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
@@ -30,7 +63,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-031",
@@ -63,7 +96,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -81,7 +114,7 @@
     "cast": [
       "Ensemble Cast"
     ],
-    "rating": 6.2,
+    "rating": 5.7,
     "votes": "2",
     "box_office": "$150M+",
     "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
@@ -96,7 +129,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-033",
@@ -114,7 +147,7 @@
     "cast": [
       "Ensemble Cast"
     ],
-    "rating": 6.6,
+    "rating": 6.5,
     "votes": "17",
     "box_office": "$150M+",
     "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
@@ -129,7 +162,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-031",
@@ -162,7 +195,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -195,7 +228,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-031",
@@ -261,7 +294,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -393,7 +426,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -492,7 +525,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -558,7 +591,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-031",
@@ -591,7 +624,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -624,7 +657,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-031",
@@ -657,7 +690,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -690,7 +723,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-033",
@@ -708,7 +741,7 @@
     "cast": [
       "Ensemble Cast"
     ],
-    "rating": 6.7,
+    "rating": 6.6,
     "votes": "3",
     "box_office": "$150M+",
     "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
@@ -723,7 +756,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-034",
@@ -756,7 +789,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-031",
@@ -789,7 +822,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -822,7 +855,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-033",
@@ -888,7 +921,7 @@
     "tagline": "A MovixWires Global Feature Spotlight.",
     "status": "Released",
     "trending": true,
-    "last_synced": "2026-12-16T12:06:21Z"
+    "last_synced": "2026-12-16T15:46:02Z"
   },
   {
     "id": "mov-032",
@@ -955,38 +988,5 @@
     "status": "Released",
     "trending": true,
     "last_synced": "2026-12-15T20:01:55Z"
-  },
-  {
-    "id": "mov-032",
-    "tmdb_id": 1288438,
-    "title": "Godzilla x Kong: Supernova",
-    "original_title": "Godzilla x Kong: Supernova",
-    "release_year": 2027,
-    "release_date": "2027-03-25",
-    "runtime": "124 min",
-    "genres": [
-      "Drama",
-      "Cinema"
-    ],
-    "director": "Various Auteurs",
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 0.0,
-    "votes": "0",
-    "box_office": "$150M+",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
-    "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
-    "critic_score": 0,
-    "certification": "PG-13",
-    "streaming": [
-      "Theatrical",
-      "Select VOD"
-    ],
-    "tagline": "A MovixWires Global Feature Spotlight.",
-    "status": "Released",
-    "trending": true,
-    "last_synced": "2026-12-12T15:23:26Z"
   }
 ]
