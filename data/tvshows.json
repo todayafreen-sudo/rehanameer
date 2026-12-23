@@ -1,6 +1,66 @@
 [
   {
     "id": "tv-026",
+    "tmdb_id": 337372,
+    "name": "Eshref Tek",
+    "first_air_date": "2026-12-15",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.9,
+    "votes": "46",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+    "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+    "critic_score": 89,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-23T06:54:43Z"
+  },
+  {
+    "id": "tv-027",
+    "tmdb_id": 291074,
+    "name": "ted: the animated series",
+    "first_air_date": "2026-12-17",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 6.4,
+    "votes": "7",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+    "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+    "critic_score": 64,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2026-12-23T06:54:43Z"
+  },
+  {
+    "id": "tv-026",
     "tmdb_id": 259909,
     "name": "Dexter: Resurrection",
     "first_air_date": "2025-07-13",
@@ -682,66 +742,6 @@
     "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
     "overview": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
-    "critic_score": 77,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-22T12:53:41Z"
-  },
-  {
-    "id": "tv-030",
-    "tmdb_id": 231620,
-    "name": "Natural High",
-    "first_air_date": "2023-08-13",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 6.7,
-    "votes": "7",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
-    "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
-    "critic_score": 67,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2026-12-22T12:53:41Z"
-  },
-  {
-    "id": "tv-031",
-    "tmdb_id": 81723,
-    "name": "The Gilded Age",
-    "first_air_date": "2022-01-24",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 7.7,
-    "votes": "320",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
     "critic_score": 77,
     "status": "Returning Series",
     "schedule": "Streaming Worldwide",
