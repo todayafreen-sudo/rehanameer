@@ -1,6 +1,186 @@
 [
   {
     "id": "tv-026",
+    "tmdb_id": 1416,
+    "name": "Grey's Anatomy",
+    "first_air_date": "2005-03-27",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.2,
+    "votes": "11,191",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
+    "critic_score": 82,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2027-01-02T11:55:32Z"
+  },
+  {
+    "id": "tv-027",
+    "tmdb_id": 2734,
+    "name": "Law & Order: Special Victims Unit",
+    "first_air_date": "1999-09-20",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.0,
+    "votes": "4,464",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+    "critic_score": 80,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2027-01-02T11:55:32Z"
+  },
+  {
+    "id": "tv-028",
+    "tmdb_id": 290897,
+    "name": "We Live in Nanjing",
+    "first_air_date": "2026-12-31",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.7,
+    "votes": "3",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+    "overview": "In 2045, Nanjing is a post-apocalyptic city reclaimed by the wilderness. Banxia uses a 725 shortwave radio to search for other survivors. In 2024, high school student Bai Yang unexpectedly picks up her signal and discovers that she is from the future. Communicating across time, they face the challenges of surviving the apocalypse.",
+    "critic_score": 87,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2027-01-02T11:55:32Z"
+  },
+  {
+    "id": "tv-029",
+    "tmdb_id": 107113,
+    "name": "Only Murders in the Building",
+    "first_air_date": "2021-08-31",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.4,
+    "votes": "2,429",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+    "critic_score": 84,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2027-01-02T11:55:32Z"
+  },
+  {
+    "id": "tv-030",
+    "tmdb_id": 79744,
+    "name": "The Rookie",
+    "first_air_date": "2018-10-16",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.5,
+    "votes": "3,717",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
+    "critic_score": 85,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2027-01-02T11:55:32Z"
+  },
+  {
+    "id": "tv-031",
+    "tmdb_id": 284200,
+    "name": "Liao Zhai",
+    "first_air_date": "2026-12-16",
+    "seasons_count": 1,
+    "episodes_count": 10,
+    "genres": [
+      "Drama",
+      "Television"
+    ],
+    "network": "Global Broadcast",
+    "creators": [
+      "Showrunner Collective"
+    ],
+    "cast": [
+      "Ensemble Cast"
+    ],
+    "rating": 8.0,
+    "votes": "7",
+    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/SLUwjcKFz8y7zGfjlYSPFNJXyC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
+    "overview": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
+    "critic_score": 80,
+    "status": "Returning Series",
+    "schedule": "Streaming Worldwide",
+    "latest_season": 1,
+    "trending": true,
+    "last_synced": "2027-01-02T11:55:32Z"
+  },
+  {
+    "id": "tv-026",
     "tmdb_id": 64840,
     "name": "Signal",
     "first_air_date": "2016-01-22",
@@ -568,185 +748,5 @@
     "latest_season": 1,
     "trending": true,
     "last_synced": "2027-01-01T09:59:36Z"
-  },
-  {
-    "id": "tv-027",
-    "tmdb_id": 254630,
-    "name": "12 12 12",
-    "first_air_date": "2026-11-12",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 6.2,
-    "votes": "86",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-    "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-    "critic_score": 62,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2027-01-01T09:59:36Z"
-  },
-  {
-    "id": "tv-028",
-    "tmdb_id": 249037,
-    "name": "The Twin",
-    "first_air_date": "2027-01-01",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 4.0,
-    "votes": "1",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/mmooHr5bUF3zzWnNzj7W0SYccFJ.jpg",
-    "overview": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
-    "critic_score": 40,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2027-01-01T09:59:36Z"
-  },
-  {
-    "id": "tv-029",
-    "tmdb_id": 224021,
-    "name": "The Åre Murders",
-    "first_air_date": "2025-02-06",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 6.7,
-    "votes": "160",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/jTR4on48eFFDwrwW3vKxZ5VNIoC.jpg",
-    "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
-    "critic_score": 67,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2027-01-01T09:59:36Z"
-  },
-  {
-    "id": "tv-030",
-    "tmdb_id": 294484,
-    "name": "Us in Wonderland",
-    "first_air_date": "2026-12-24",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 7.1,
-    "votes": "4",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
-    "overview": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
-    "critic_score": 71,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2027-01-01T09:59:36Z"
-  },
-  {
-    "id": "tv-026",
-    "tmdb_id": 73223,
-    "name": "Black Clover",
-    "first_air_date": "2017-10-03",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 8.5,
-    "votes": "2,368",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-    "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
-    "critic_score": 85,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2027-01-01T07:53:38Z"
-  },
-  {
-    "id": "tv-027",
-    "tmdb_id": 124364,
-    "name": "FROM",
-    "first_air_date": "2022-02-20",
-    "seasons_count": 1,
-    "episodes_count": 10,
-    "genres": [
-      "Drama",
-      "Television"
-    ],
-    "network": "Global Broadcast",
-    "creators": [
-      "Showrunner Collective"
-    ],
-    "cast": [
-      "Ensemble Cast"
-    ],
-    "rating": 8.5,
-    "votes": "4,594",
-    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-    "critic_score": 85,
-    "status": "Returning Series",
-    "schedule": "Streaming Worldwide",
-    "latest_season": 1,
-    "trending": true,
-    "last_synced": "2027-01-01T07:53:38Z"
   }
 ]
